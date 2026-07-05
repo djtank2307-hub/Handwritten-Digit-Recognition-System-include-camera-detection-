@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+.venv
+env/
+venv/
+
+# MNIST dataset (large file, downloaded automatically by train.py)
+data/
+data/mnist.npz
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

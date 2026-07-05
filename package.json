@@ -1,0 +1,19 @@
+{
+  "name": "digitvision-ai",
+  "version": "1.0.0",
+  "description": "Interactive Handwritten Digit Recognition System powered by a NumPy-trained Neural Network",
+  "scripts": {
+    "start": "python server.py",
+    "train": "python train.py",
+    "init-weights": "python init_weights.py"
+  },
+  "keywords": [
+    "digit-recognition",
+    "neural-network",
+    "mnist",
+    "machine-learning",
+    "numpy"
+  ],
+  "author": "",
+  "license": "MIT"
+}
